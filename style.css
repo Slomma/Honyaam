@@ -1,0 +1,23 @@
+:root{--g:#0d5c46;--gold:#c9a227;--cream:#fffaf0}
+*{box-sizing:border-box;margin:0}
+body{font-family:"Segoe UI",Tahoma,"Noto Naskh Arabic",serif;background:var(--cream);color:#2a2a2a;line-height:1.8}
+.hero{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:24px;padding:40px 20px;background:linear-gradient(160deg,#06281f,var(--g));color:#fff;text-align:center}
+.hero-text{flex:1 1 300px}.bis{color:var(--gold);font-size:1.6rem}
+h1{font-size:3rem;color:#f5d36b}h2{font-family:Arial,sans-serif;letter-spacing:3px;border-top:2px solid var(--gold);display:inline-block;padding-top:6px;margin:6px 0 14px}
+.dua{margin-bottom:18px}
+.hero-img{width:min(300px,80%);border-radius:20px;border:4px solid var(--gold);box-shadow:0 10px 30px #0008}
+main{max-width:860px;margin:auto;padding:20px}
+section{margin:22px 0}h3{color:var(--g);font-size:1.4rem;margin-bottom:10px}
+.card{background:#fff;border:1px solid #e4cf8a;border-radius:16px;padding:20px;text-align:center;box-shadow:0 4px 14px #0001}
+.gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:12px}
+.gallery img{width:100%;height:260px;object-fit:cover;border-radius:12px;cursor:pointer;transition:transform .2s}
+.gallery img:hover{transform:scale(1.03)}
+video{width:100%;max-height:420px;border-radius:12px;background:#000;margin-bottom:12px}
+.btn{display:inline-block;background:var(--gold);color:#fff;padding:10px 24px;border-radius:30px;text-decoration:none;font-weight:bold;transition:background .2s}
+.btn:hover{background:var(--g)}
+footer{background:#06281f;color:#fff;text-align:center;padding:30px 20px}
+footer h3{color:#f5d36b}.social{display:flex;justify-content:center;gap:14px;flex-wrap:wrap;margin:14px 0}
+.social a{display:flex;align-items:center;gap:8px;color:#fff;text-decoration:none;padding:10px 22px;border-radius:30px;font-weight:bold}
+.social svg{width:24px}.wa{background:#25d366}.fb{background:#1877f2}.small{opacity:.7;font-size:.85rem}
+.lightbox{position:fixed;inset:0;background:#000c;display:flex;align-items:center;justify-content:center;z-index:9}
+.lightbox img{max-width:92%;max-height:92%;border-radius:12px}
