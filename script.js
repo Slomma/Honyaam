@@ -1,15 +1,81 @@
-// عدّل رقم الواتساب (بالصيغة الدولية بدون +) ورابط صفحة الفيسبوك هنا
-const WHATSAPP_NUMBER = "201000000000";
-const FACEBOOK_URL = "https://www.facebook.com/";
-document.getElementById("waLink").href = "https://wa.me/" + WHATSAPP_NUMBER;
-document.getElementById("fbLink").href = FACEBOOK_URL;
-// عرض الصور مكبّرة
-document.querySelectorAll(".gallery img").forEach(img => {
-  img.addEventListener("click", () => {
-    const box = document.createElement("div");
-    box.className = "lightbox";
-    box.innerHTML = '<img src="' + img.src + '" alt="">';
-    box.onclick = () => box.remove();
-    document.body.appendChild(box);
-  });
+// تكبير الصور
+
+function openImage(img) {
+
+    const modal = document.getElementById("imageModal");
+
+    const modalImg = document.getElementById("modalImage");
+
+    modal.style.display = "flex";
+
+    modalImg.src = img.src;
+}
+
+
+// إغلاق الصورة
+
+function closeImage() {
+
+    document.getElementById("imageModal").style.display = "none";
+
+}
+
+
+// مشاركة الموقع
+
+async function shareWebsite() {
+
+    const shareData = {
+
+        title: "عمرة مباركة - Hassan",
+
+        text: "بارك الله في عمرتك وتقبل منك صالح الأعمال.",
+
+        url: window.location.href
+
+    };
+
+    if (navigator.share) {
+
+        try {
+
+            await navigator.share(shareData);
+
+        } catch (error) {
+
+            console.log(error);
+
+        }
+
+    } else {
+
+        try {
+
+            await navigator.clipboard.writeText(
+                window.location.href
+            );
+
+            alert("تم نسخ رابط الموقع!");
+
+        } catch (error) {
+
+            alert("انسخ رابط الموقع من المتصفح.");
+
+        }
+
+    }
+
+}
+
+
+// إغلاق نافذة الصور بزر Escape
+
+document.addEventListener("keydown", function(event) {
+
+    if (event.key === "Escape") {
+
+        closeImage();
+
+    }
+
 });
