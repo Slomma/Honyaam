@@ -16,7 +16,7 @@ body {
         rgba(5, 25, 18, 0.85),
         rgba(5, 25, 18, 0.90)
     ),
-    url("assets/Hoo.png") center / cover fixed;
+    url("honyaam/assets/Hoo.png") center / cover fixed;
 
     color: white;
     line-height: 1.9;
